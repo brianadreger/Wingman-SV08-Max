@@ -63,7 +63,7 @@ Settle, check with the nozzle, level, map the bed hot. Only then the nozzle taps
 <td width="50%" valign="top">
 <img src="images/card_chamber.webp" alt="Chart of one ASA run: the chamber reaches 59 degrees in about 15 minutes and reads 60.1 to 60.2 while printing." width="100%">
 <h3>Cabin Heat and Descent: the chamber, managed from start to finish</h3>
-On December 20: within a degree of 60 °C after about 15 minutes, then 59.8 to 60.2 °C over 1.9 hours of recorded ASA printing. When the print is done, bed and chamber come down in steps. If the toolhead board gets too hot, Wingman lowers the chamber to protect it ([guide](docs/Wingman_SV08_Max_Guide.pdf), 3.6).
+On December 20: within a degree of 60 °C after about 15 minutes, then 59.8 to 60.2 °C over 1.9 hours of recorded ASA printing. When the print is done, bed and chamber come down in steps. If the toolhead board gets too hot, Wingman lowers the chamber to protect it (<a href="docs/Wingman_SV08_Max_Guide.pdf">guide</a>, 3.6).
 </td>
 <td width="50%" valign="top">
 <img src="images/card_tuning.webp" alt="Belt comparison and input shaper graphs made by the printer." width="100%">
