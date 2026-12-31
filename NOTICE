@@ -1,0 +1,55 @@
+WINGMAN FOR SV08 MAX: SOURCES AND CREDITS
+
+1. Written for this project
+   GroundCrew.html, groundcrew.py, GroundCrew.cfg, BlackBox.txt
+     GNU GPLv3. The Wingman files below are inside GroundCrew.html. It also
+     holds checksums and settings of Sovol's 2.1.9 files and a template of
+     Sovol's printer.cfg, to compare yours with.
+   sv08max_print.py, sv08max_chamber.py, SV08Max_Print.cfg
+     GNU GPLv3, as their headers say. They run inside Klipper and use its
+     interfaces.
+     They follow methods, constants and default values from RatOS by Rat Rig:
+     heat soak thresholds, prime blob shape, nozzle growth calibration,
+     pressure advance tower, belt and shaper buttons. RatOS is GNU GPLv3:
+       Copyright (C) 2025 Tom Glastonbury
+       Copyright (C) 2024 Helge Keck
+       Copyright (C) 2024 Mikkel Schmidt
+     A comparison with the RatOS source found no copied block of code.
+
+2. Based on Sovol's files
+   Source: the stock files that Sovol's software 2.1.9 keeps on the printer
+     (/home/sovol/patch/config, dated August and September 2025).
+     Sovol publishes an earlier version, 2.0.1, at github.com/Sovol3d/SV08MAX
+     (revision 68c28ea4ef5a81279d69c0e7d3b6433f0945192b).
+   SV08Max_Macros.cfg        from the Macro.cfg on Brian's printer: hooks for
+                             this package added, buffer steps removed
+   SV08Max_Macros_Stock.cfg  from the Macro.cfg of software 2.1.9: hooks for
+                             this package added. Lines marked "sv08" or
+                             "chamber" are ours
+   SV08Max_Chamber.cfg       the heater's hardware section is from Sovol's
+                             chamber_hot.cfg; settings and commands are ours
+     That repository has no license file. This project assumes that these
+     files may be shared and changed under the GNU GPLv3, like Klipper, which
+     they configure.
+
+3. Methods and parts by others, linked and not included
+   Extruder calibration with a ruler: Ellis' Print Tuning Guide, ellis3dp.com
+   Recirculation pipe: SV08 Max Chamber Heater recycler by Morganator,
+     printables.com/model/1791346
+
+4. Documents and pictures
+   Guide, README, photos, diagrams, charts, logo
+     Copyright (C) 2026 Brian Dreger. Creative Commons Attribution 4.0
+     (CC BY 4.0): share and change them, and name the author.
+     creativecommons.org/licenses/by/4.0/
+   Screenshots show Mainsail (GNU GPLv3) on Brian's printer. The belt and
+     shaper graphs are drawn by Klipper's own scripts.
+   Fonts in the PDFs: Fira Sans (SIL Open Font License 1.1), DejaVu Sans
+     Mono (Bitstream Vera license).
+
+5. Needed on the printer, not included
+   Klipper (GNU GPLv3), Moonraker, Mainsail, Sovol's own software.
+
+Not affiliated with Sovol, Rat Rig, Klipper or Mainsail.
+
+The full license text is in LICENSE.txt.

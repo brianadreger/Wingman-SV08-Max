@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src @@CSP@@; style-src @@CSS_CSP@@; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ground Crew for SV08 Max</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div>
+  <p class="brand">Wingman for SV08 Max</p>
+  <h1>Ground Crew</h1>
+  <p class="lead">Checks your settings and gets them ready for Wingman. This page works offline. Nothing leaves your computer.</p>
+</div></header>
+<main>
+  <section id="first">
+    <h2>First, the printer itself</h2>
+    <p>These come before any setting, because the tuning builds on them. "Guide" is the PDF in your download. Your full list, made for your printer, is in step 5.</p>
+    <ul class="parts">
+      <li><b>Every screw tight:</b> frame, gantry, motion parts, toolhead. Snug is enough: too much force strips threads and cracks parts. Guide, 1.1.</li>
+      <li><b>The bed plate too:</b> eight screws under the removable steel sheet, four near the corners and four around the middle. Only when the bed is cold, and only snug. Factory threadlocker doesn't mean a screw is tight. If one turns, take it out, clean it and refit it with fresh blue threadlocker. Snug only, don't crank it down. Check them again from time to time. Guide, 1.1.</li>
+      <li><b>Belts:</b> both the same, about 93 Hz. Stock is about 77 Hz. Guide, 1.2.</li>
+      <li><b>Nozzle:</b> did you set your own limit for the hotend below 255 °C? Then leave this out. Everybody else: heat it to 250 °C, loosen it 1/8 turn, then tighten it firmly, without force. Careful, it is hot. Heat off, and let everything cool down. Guide, 1.1.</li>
+      <li><b>Filament buffer:</b> we recommend bypassing it. Guide, 1.1.</li>
+    </ul>
+  </section>
+  <section class="step" id="input">
+    <h2><span class="num">1</span>Your printer's data</h2>
+    <p>Black Box reads what Ground Crew needs to know. It runs once, then disables itself: its line in printer.cfg is gone, and BlackBox.txt is empty. It changes no setting. Start it only when nothing is printing. <b>Did you just calibrate something? Save it first</b>, the restart in step 3 would lose it.</p>
+    <ol class="how">
+      <li>Save this file: <button id="get-blackbox">Save BlackBox.txt</button></li>
+      <li>In Mainsail open <b>Machine</b>. Under <b>Root</b> pick <b>config</b>. Upload the file right there, not into one of the folders below it. Its name must be exactly <code>BlackBox.txt</code>.</li>
+      <li>In the same place, <b>config</b>, open <b>printer.cfg</b>. Put this line at the very top, on a line of its own, and press <b>Save &amp; Restart</b>:
+        <span class="copy"><code id="line-blackbox">[include BlackBox.txt]</code><button data-copy="line-blackbox">Copy</button></span></li>
+      <li>Wait for the pop-up <b>Black Box is done</b>. It names your file, <code>blackbox-PRIVATE-….json</code>.</li>
+      <li>Go back to <b>Machine</b>, Root <b>config</b>. If your file is not in the list yet, click the refresh icon &#8635; above it. Right-click the file, press <b>Download</b>. On a phone or tablet: tick the file and tap the download button. The zip you get is fine too.</li>
+      <li>Drop it here:</li>
+    </ol>
+    <label class="drop" id="drop" for="file"><b>Drop the file here</b><span>or click to choose it</span></label>
+    <input type="file" id="file" accept=".json,.zip,application/json,application/zip">
+    <p class="state" id="file-state" role="status"></p>
+    <details class="card"><summary>Something went wrong?</summary>
+      <p><b>Klipper says that BlackBox.txt does not exist.</b> Upload BlackBox.txt to <b>Machine</b>, Root <b>config</b>, under exactly this name and press Restart. This works wherever the line stands.</p>
+      <p><b>Klipper shows another error after the restart.</b> In <b>Machine</b>, Root <b>config</b>, open <b>printer.cfg</b>, take the line out, press <b>Save &amp; Restart</b>, and start over.</p>
+      <p><b>No pop-up.</b> Look into the console. Black Box writes the same words there, and your file may already be in Machine, Root config.</p>
+      <p><b>You want to run it again.</b> Upload BlackBox.txt again and add the line again. One upload is one run.</p>
+      <p><b>The empty BlackBox.txt.</b> Leave it where it is. It does nothing, and Klipper does not start if a line names a file that is gone.</p></details>
+    <div id="data" hidden><div class="card"><h3 id="data-title"></h3><table id="data-table"></table></div>
+      <p class="what" id="help">Do you want to ask for help in public? Post only the help file. It has no names, IDs, network data or text of yours. <button id="get-help" class="small">Save the help file</button></p></div>
+  </section>
+  <section class="step off" id="questions">
+    <h2><span class="num">2</span>Three questions</h2>
+    <fieldset><legend>Your filament buffer</legend>
+      <label><input type="radio" name="buffer" value="bypassed"><span><b>Bypassed</b>, or I will bypass it now. Recommended</span></label>
+      <label><input type="radio" name="buffer" value="connected"><span><b>Connected</b>, as shipped</span></label></fieldset>
+    <fieldset><legend>Chamber heating</legend>
+      <p>The heater alone is not enough. Wingman needs all four:</p>
+      <ul class="parts"><li><b>Sovol's chamber heater</b></li><li><b>both duct fans</b>, on FAN2 and FAN3</li><li><b>the recirculation pipe</b> between them</li><li><b>the outlet thermistor</b> (100K 3950), on TBOX2</li></ul>
+      <label><input type="radio" name="heater" value="no"><span><b>No</b> chamber heater</span></label>
+      <label><input type="radio" name="heater" value="partly"><span><b>Not complete</b>, at least one of the four is missing</span></label>
+      <label><input type="radio" name="heater" value="yes"><span><b>Yes</b>, all four are fitted</span></label></fieldset>
+    <fieldset><legend>Is a part not Sovol's original? Hotend, nozzle size (0.4 mm), boards, sensors, motors</legend>
+      <label><input type="radio" name="parts" value="no"><span><b>No</b>, it is all original</span></label>
+      <label><input type="radio" name="parts" value="yes"><span><b>Yes</b>, something was changed</span></label></fieldset>
+  </section>
+  <section class="step" id="result" hidden>
+    <h2><span class="num">3</span>Result</h2>
+    <div class="verdict" id="verdict" role="status"><h3 id="verdict-title"></h3><p id="verdict-text"></p></div>
+    <div id="details"></div>
+    <div id="downloads" hidden>
+      <h2><span class="num">4</span>Install</h2>
+      <p>Nothing may be printing, and every calibration must be saved: step 2 restarts Klipper.</p>
+      <p class="what">You want to look at the result first? <button id="get-cfg" class="small">Show me the new printer.cfg</button></p>
+      <ol class="how"><li>You have two files already: <code>groundcrew.py</code> and <code>GroundCrew.cfg</code>. They came with the ZIP from GitHub, <code>Wingman-SV08-Max.zip</code>, and are in the folder that you unpacked, right next to this page. In Mainsail open <b>Machine</b>. Under <b>Root</b> pick <b>config</b>. Upload both right there, not into one of the folders below it.</li>
+        <li>In the same place, <b>config</b>, open <b>printer.cfg</b>. Put this line at the very top, on a line of its own, and press <b>Save &amp; Restart</b>:
+          <span class="copy"><code id="line-groundcrew">[include GroundCrew.cfg]</code><button data-copy="line-groundcrew">Copy</button></span></li>
+        <li>Now the third file. It is made for this printer only: <button id="get-install" class="main">Download the install file</button><br>
+          Upload it to <b>Machine</b>, Root <b>config</b>, too. Its name must be exactly <code>groundcrew-install.json</code>. Did your browser add a number, like (1)? Then rename it first.</li>
+        <li>The printer is at rest and cold. Type this in Mainsail's console:
+          <span class="copy"><code id="line-install">GROUND_CREW_INSTALL</code><button data-copy="line-install">Copy</button></span>
+          It checks everything again and makes a backup. If Klipper does not start, it normally goes back by itself. If not: guide, 6.4. The console says when Wingman runs. Then Mainsail also shows a badge with the version at the top, next to your printer's name. Not there? Reload the page.</li></ol>
+    </div>
+  </section>
+  <section class="step" id="checklist" hidden>
+    <h2><span class="num">5</span>Your checklist</h2>
+    <p id="list-setup"></p>
+    <p class="buttons"><button id="print-list">Print it, before you install</button></p>
+    <div id="list"></div>
+  </section>
+</main>
+<footer><p>Ground Crew <span data-fill="tool_version"></span> · for Sovol 2.1.9 and stock hardware · Brian Dreger · GPL-3.0. Not from Sovol, and not certified by anyone.</p></footer>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

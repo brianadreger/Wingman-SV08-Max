@@ -1,0 +1,27 @@
+# BlackBox.txt | collects what Ground Crew needs, once
+# Wingman for SV08 Max | Brian Dreger | GPL-3.0
+#
+# 1. In Mainsail open Machine, Root: config. Upload this file right there.
+#    The printer is not printing.
+# 2. In the same place open printer.cfg, put this as the very first line, Save & Restart:
+#        [include BlackBox.txt]
+# 3. Wait for the pop-up. It names the one file to download.
+#
+# Black Box takes the line out again and empties this file. If you started it
+# by mistake: let it finish, it changes none of your settings.
+# The program is in the lines below that begin with a number sign and a colon.
+
+[gcode_shell_command black_box]
+command: /usr/bin/python3 -I -c "import sys,zlib,base64;f='/home/sovol/printer_data/config/BlackBox.txt';d=open(f,'rb').read();h=chr(35)+':';t=[l[2:].strip()for l in d.decode().split(chr(10))if l[:2]==h];sys.argv=[f,'once'];t and exec(compile(zlib.decompress(base64.b64decode(''.join(t))),f,'exec'),{'__name__':'__main__','__file__':f,'READ':d})"
+timeout: 240.
+verbose: True
+
+[delayed_gcode black_box]
+initial_duration: 2.
+gcode:
+    RESPOND TYPE=command MSG="action:prompt_begin Black Box"
+    RESPOND TYPE=command MSG="action:prompt_text Collecting your printer's data. Please do not turn the printer off."
+    RESPOND TYPE=command MSG="action:prompt_show"
+    RUN_SHELL_COMMAND CMD=black_box
+
+@@PROGRAM@@

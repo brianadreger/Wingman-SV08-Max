@@ -1,0 +1,23 @@
+/* >>> Wingman badge @@VERSION@@: put in by Ground Crew, taken out by RETURN_TO_BASE. Do not edit. */
+.topbar .v-toolbar__title { text-overflow: clip; }
+.topbar .v-toolbar__title::after {
+  content: "Wingman @@VERSION@@"; display: inline-block; position: sticky; right: 0;
+  vertical-align: middle; height: 26px; line-height: 26px; margin-left: 14px; padding: 0 10px 0 66px;
+  border-radius: 13px; font-size: 13px; font-weight: 500; letter-spacing: .02em;
+  color: #cfe3f8; background: #313a43 @@DARK@@ 9px 50% / 50px auto no-repeat;
+}
+.topbar.theme--light .v-toolbar__title::after {
+  color: #1f4f86; background-color: #dde6ee;
+  background-image: @@LIGHT@@;
+}
+@media (max-width: 759px), (min-width: 960px) and (max-width: 1099px) {
+  .topbar .v-toolbar__title { line-height: 1.2; text-overflow: ellipsis; }
+  .topbar .v-toolbar__title::after, .topbar.theme--light .v-toolbar__title::after {
+    display: block; position: static; height: 13px; line-height: 13px; margin: 0; padding: 0 0 0 35px;
+    border-radius: 0; font-size: 10px; letter-spacing: 0; background-color: transparent; background-position: 0 50%; background-size: 31px auto;
+  }
+}
+@media (max-width: 430px) {
+  .topbar .v-toolbar__title::after { content: "@@VERSION@@"; }
+}
+/* <<< Wingman badge */

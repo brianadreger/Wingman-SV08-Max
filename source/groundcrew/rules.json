@@ -1,0 +1,1788 @@
+{
+ "about": "One row for every setting of Sovol's printer.cfg 2.1.9. Written by make_rules.py",
+ "commands": [
+  "ABORT",
+  "ACCELEROMETER_DEBUG_READ",
+  "ACCELEROMETER_DEBUG_WRITE",
+  "ACCELEROMETER_MEASURE",
+  "ACCELEROMETER_QUERY",
+  "ACCEPT",
+  "ACTIVATE_EXTRUDER",
+  "ADJUSTED",
+  "ANGLE_CALIBRATE",
+  "ANGLE_DEBUG_READ",
+  "ANGLE_DEBUG_WRITE",
+  "AXIS_TWIST_COMPENSATION_CALIBRATE",
+  "BED_MESH_CALIBRATE",
+  "BED_MESH_CLEAR",
+  "BED_MESH_MAP",
+  "BED_MESH_OFFSET",
+  "BED_MESH_OUTPUT",
+  "BED_MESH_PROFILE",
+  "BED_SCREWS_ADJUST",
+  "BED_TILT_CALIBRATE",
+  "BLTOUCH_DEBUG",
+  "BLTOUCH_STORE",
+  "BUFFER_LONG_UNLOAD_FILAMENT",
+  "BUFFER_STEPPER",
+  "CALC_MEASURED_SKEW",
+  "CANCEL_PRINT",
+  "CHAMBER_FANS_READY",
+  "CHAMBER_HEATER_OFF",
+  "CHAMBER_HEATER_ON",
+  "CHAMBER_OFF",
+  "CHAMBER_RESUME",
+  "CHAMBER_SET",
+  "CHAMBER_STATUS",
+  "CHAMBER_WAIT",
+  "CHANG_ROOT_MAIN",
+  "CHECK_FILAMENT_SENSOR",
+  "CHECK_FILAMENT_STATUS",
+  "CLEAN_NOZZLE",
+  "CLEAR_LAST_FILE",
+  "CLEAR_PAUSE",
+  "CONTINUE_PRINT_D",
+  "DELTA_ANALYZE",
+  "DELTA_CALIBRATE",
+  "DISABLE_FILAMENT_WIDTH_LOG",
+  "DISABLE_FILAMENT_WIDTH_SENSOR",
+  "DUMP_TMC",
+  "ECHO",
+  "EDDY_CALIBRATE",
+  "EDDY_QUERY_LOOP",
+  "ENABLE_FILAMENT_WIDTH_LOG",
+  "ENABLE_FILAMENT_WIDTH_SENSOR",
+  "ENDSTOP_PHASE_CALIBRATE",
+  "END_PRINT",
+  "EXCLUDE_OBJECT",
+  "EXCLUDE_OBJECT_DEFINE",
+  "EXCLUDE_OBJECT_END",
+  "EXCLUDE_OBJECT_START",
+  "FEED_LOOP",
+  "FIRMWARE_RESTART",
+  "FORCE_MOVE",
+  "G0",
+  "G1",
+  "G10",
+  "G11",
+  "G17",
+  "G18",
+  "G19",
+  "G2",
+  "G20",
+  "G21",
+  "G28",
+  "G3",
+  "G31",
+  "G4",
+  "G90",
+  "G91",
+  "G92",
+  "GENERATE_BELT_TENSION_GRAPH",
+  "GENERATE_SHAPER_GRAPHS",
+  "GET_CURRENT_SKEW",
+  "GET_GCODE_STATE",
+  "GET_POSITION",
+  "GET_RETRACTION",
+  "GET_TIMELAPSE_SETUP",
+  "HEAT_SOAK",
+  "HELP",
+  "HYPERLAPSE",
+  "INITIALIZE_PA_TUNING",
+  "INIT_TMC",
+  "LDC1612_QUERY_LOOP",
+  "LDC_CALIBRATE",
+  "LDC_CALIBRATE_DRIVE_CURRENT",
+  "LOAD_FILAMENT",
+  "LOG_Z",
+  "M104",
+  "M105",
+  "M106",
+  "M107",
+  "M109",
+  "M110",
+  "M112",
+  "M114",
+  "M115",
+  "M117",
+  "M118",
+  "M119",
+  "M140",
+  "M141",
+  "M18",
+  "M190",
+  "M191",
+  "M20",
+  "M204",
+  "M21",
+  "M220",
+  "M221",
+  "M23",
+  "M24",
+  "M25",
+  "M26",
+  "M27",
+  "M400",
+  "M405",
+  "M406",
+  "M407",
+  "M600",
+  "M73",
+  "M82",
+  "M83",
+  "M84",
+  "MAINLED_OFF",
+  "MAINLED_ON",
+  "MANUAL_FEED",
+  "MANUAL_PROBE",
+  "MANUAL_STEPPER",
+  "MEASURE_AXES_NOISE",
+  "MOVE_TO_CENTER",
+  "NEXT",
+  "NOZZLE_CLOG_CHECK",
+  "NOZZLE_GROWTH_CALIBRATE",
+  "O1",
+  "O21",
+  "O22",
+  "O23",
+  "O24",
+  "O25",
+  "O26",
+  "O27",
+  "O28",
+  "O29",
+  "O30",
+  "O31",
+  "O32",
+  "O9",
+  "OBICO_LINK_STATUS",
+  "PALETTE_CLEAR",
+  "PALETTE_CONNECT",
+  "PALETTE_CUT",
+  "PALETTE_DISCONNECT",
+  "PALETTE_SMART_LOAD",
+  "PAUSE",
+  "PID_CALIBRATE",
+  "PLR_TEMPERATURE_WAIT",
+  "PRIME_BLOB",
+  "PRINT_END",
+  "PRINT_START",
+  "PROBE",
+  "PROBE_ACCURACY",
+  "PROBE_ACCURACY1",
+  "PROBE_CALIBRATE",
+  "PROBE_CALIBRATE1",
+  "PROBE_DRIFT_MEASURE",
+  "PROBE_EDDY_CURRENT_CALIBRATE",
+  "PROBE_PRESSURE1",
+  "QUAD_GANTRY_LEVEL",
+  "QUERY_ADC",
+  "QUERY_BUTTON",
+  "QUERY_ENDSTOPS",
+  "QUERY_FILAMENT_SENSOR",
+  "QUERY_FILAMENT_WIDTH",
+  "QUERY_PROBE",
+  "QUERY_PROBE1",
+  "QUERY_RAW_FILAMENT_WIDTH",
+  "RESET_FILAMENT_WIDTH_SENSOR",
+  "RESET_SMART_EFFECTOR",
+  "RESPOND",
+  "RESTART",
+  "RESTORE_DUAL_CARRIAGE_STATE",
+  "RESTORE_GCODE_STATE",
+  "RESUME",
+  "RESUME_INTERRUPTED",
+  "RUN_PROBE_PRESSURE",
+  "RUN_PROBE_VIR_CONTACT",
+  "RUN_SHELL_COMMAND",
+  "SAVE_CONFIG",
+  "SAVE_DUAL_CARRIAGE_STATE",
+  "SAVE_GCODE_STATE",
+  "SAVE_LAST_FILE",
+  "SAVE_VARIABLE",
+  "SCREWS_TILT_CALCULATE",
+  "SDCARD_LOOP_BEGIN",
+  "SDCARD_LOOP_DESIST",
+  "SDCARD_LOOP_END",
+  "SDCARD_PRINT_FILE",
+  "SDCARD_RESET_FILE",
+  "SET_DIGIPOT",
+  "SET_DISPLAY_GROUP",
+  "SET_DISPLAY_TEXT",
+  "SET_DUAL_CARRIAGE",
+  "SET_EXTRUDER_ROTATION_DISTANCE",
+  "SET_E_ROTATION_DISTANCE",
+  "SET_FAN_SPEED",
+  "SET_FILAMENT_SENSOR",
+  "SET_GCODE_OFFSET",
+  "SET_GCODE_VARIABLE",
+  "SET_HEATER_TEMPERATURE",
+  "SET_IDLE_TIMEOUT",
+  "SET_INPUT_SHAPER",
+  "SET_KINEMATIC_POSITION",
+  "SET_LED",
+  "SET_LED_TEMPLATE",
+  "SET_PAUSE_AT_LAYER",
+  "SET_PAUSE_NEXT_LAYER",
+  "SET_PIN",
+  "SET_PRESSURE_ADVANCE",
+  "SET_PRINT_STATS_INFO",
+  "SET_RETRACTION",
+  "SET_SERVO",
+  "SET_SKEW",
+  "SET_SMART_EFFECTOR",
+  "SET_STEPPER_ENABLE",
+  "SET_TEMPERATURE_FAN_TARGET",
+  "SET_TMC_CURRENT",
+  "SET_TMC_FIELD",
+  "SET_VELOCITY_LIMIT",
+  "SET_Z_THERMAL_ADJUST",
+  "SHAPER_CALIBRATE",
+  "SKEW_PROFILE",
+  "SOVOL_GET_STATE",
+  "START_PRINT",
+  "STATUS",
+  "STEPPER_BUZZ",
+  "SVMAX_SETTINGS",
+  "SYNC_EXTRUDER_MOTION",
+  "TEMPERATURE_PROBE_ABORT",
+  "TEMPERATURE_PROBE_CALIBRATE",
+  "TEMPERATURE_PROBE_COMPLETE",
+  "TEMPERATURE_PROBE_ENABLE",
+  "TEMPERATURE_PROBE_NEXT",
+  "TEMPERATURE_WAIT",
+  "TESTZ",
+  "TEST_RESONANCES",
+  "TEST_STREAM_DELAY",
+  "TIMELAPSE_RENDER",
+  "TIMELAPSE_TAKE_FRAME",
+  "TOOLHEAD_SENSOR_CALIBRATE",
+  "TUNING_TOWER",
+  "TURN_OFF_HEATERS",
+  "UNLOAD_FILAMENT",
+  "UPDATE_DELAYED_GCODE",
+  "VARIABLES",
+  "Z_ENDSTOP_CALIBRATE",
+  "Z_OFFSET_APPLY_DELTA_ENDSTOPS",
+  "Z_OFFSET_APPLY_ENDSTOP",
+  "Z_OFFSET_APPLY_PROBE",
+  "Z_OFFSET_APPLY_PROBE1",
+  "Z_OFFSET_CALIBRATION",
+  "Z_OFFSET_CLEAR",
+  "Z_OFFSET_SAVE",
+  "Z_TILT_ADJUST",
+  "_ALL_FAN_OFF",
+  "_CANCEL_PARK",
+  "_CHANGE_STEPS",
+  "_CLIENT_EXTRUDE",
+  "_CLIENT_RETRACT",
+  "_CONTINUE_LOAD_FILAMENT",
+  "_END_PARK",
+  "_GLOBAL_VAR",
+  "_HOTEND_FAN_CHECK",
+  "_IDLE_TIMEOUT",
+  "_OBICO_LAYER_CHANGE",
+  "_OBICO_RELINK",
+  "_PAUSE_HEAT_ARM",
+  "_PAUSE_HEAT_DONE",
+  "_PAUSE_HEAT_OFF",
+  "_PAUSE_HEAT_TIMER",
+  "_RESUME_CONTINUE",
+  "_SET_TIMELAPSE_SETUP",
+  "_SVMAX_AFTER_START",
+  "_SVMAX_BEFORE_START",
+  "_SVMAX_CLEAN_TARGET",
+  "_SVMAX_MACROS_VERSION",
+  "_TIMELAPSE_NEW_FRAME",
+  "_TOOLHEAD_PARK_PAUSE_CANCEL"
+ ],
+ "guarded_sections": [
+  "verify_heater",
+  "heater_fan",
+  "idle_timeout",
+  "heater_bed",
+  "extruder",
+  "homing_override"
+ ],
+ "harmless_options": [
+  "instantaneous_corner_velocity",
+  "smooth_time",
+  "pwm_cycle_time",
+  "max_extrude_only_velocity",
+  "max_extrude_only_accel"
+ ],
+ "may_be_switched_off": [
+  "gcode_macro",
+  "gcode_shell_command",
+  "temperature_sensor",
+  "respond",
+  "firmware_retraction",
+  "display_status",
+  "gcode_button",
+  "menu",
+  "neopixel",
+  "led",
+  "exclude_object",
+  "pause_resume",
+  "save_variables"
+ ],
+ "rows": {
+  "adc_temperature extruder_thermistor": {
+   "resistance1": {
+    "kind": "hardware",
+    "stock": "1268.60"
+   },
+   "resistance2": {
+    "kind": "hardware",
+    "stock": "1920.98"
+   },
+   "resistance3": {
+    "kind": "hardware",
+    "stock": "2398.52"
+   },
+   "temperature1": {
+    "kind": "hardware",
+    "stock": "25"
+   },
+   "temperature2": {
+    "kind": "hardware",
+    "stock": "180"
+   },
+   "temperature3": {
+    "kind": "hardware",
+    "stock": "300"
+   }
+  },
+  "bed_mesh": {
+   "algorithm": {
+    "kind": "plain",
+    "stock": "bicubic"
+   },
+   "fade_end": {
+    "kind": "plain",
+    "stock": "10"
+   },
+   "fade_start": {
+    "kind": "wingman",
+    "stock": "0",
+    "value": "0.6"
+   },
+   "horizontal_move_z": {
+    "kind": "plain",
+    "stock": "1.5"
+   },
+   "mesh_max": {
+    "kind": "plain",
+    "stock": "476,490"
+   },
+   "mesh_min": {
+    "kind": "plain",
+    "stock": "13,15"
+   },
+   "move_check_distance": {
+    "kind": "wingman",
+    "stock": null,
+    "value": "3"
+   },
+   "probe_count": {
+    "kind": "wingman",
+    "stock": "60,60",
+    "value": "49,49"
+   },
+   "scan_overshoot": {
+    "kind": "plain",
+    "stock": "4"
+   },
+   "speed": {
+    "kind": "wingman",
+    "stock": "400",
+    "value": "300"
+   },
+   "split_delta_z": {
+    "kind": "wingman",
+    "stock": null,
+    "value": "0.01"
+   }
+  },
+  "exclude_object": {},
+  "extruder": {
+   "control": {
+    "kind": "measured",
+    "range": [
+     "word",
+     "pid"
+    ],
+    "stock": "pid"
+   },
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PA9"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!extra_mcu:PA11"
+   },
+   "filament_diameter": {
+    "kind": "hardware",
+    "stock": "1.75"
+   },
+   "full_steps_per_rotation": {
+    "kind": "hardware",
+    "stock": "200"
+   },
+   "heater_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PB7"
+   },
+   "max_extrude_cross_section": {
+    "keep": "0.6",
+    "kind": "safety",
+    "missing": "0.64",
+    "stock": "60",
+    "strict": "lower"
+   },
+   "max_extrude_only_distance": {
+    "keep": "50",
+    "kind": "safety",
+    "missing": "50",
+    "stock": "150",
+    "strict": "lower"
+   },
+   "max_power": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "1.0",
+    "strict": "lower"
+   },
+   "max_temp": {
+    "keep": "210",
+    "kind": "safety",
+    "stock": "310",
+    "strict": "lower"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "min_extrude_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "170",
+    "stock": "150",
+    "strict": "higher"
+   },
+   "min_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "-0",
+    "strict": "higher"
+   },
+   "nozzle_diameter": {
+    "kind": "nozzle",
+    "stock": "0.400"
+   },
+   "pid_kd": {
+    "kind": "measured",
+    "range": [
+     "number",
+     1,
+     3000
+    ],
+    "stock": "62.823"
+   },
+   "pid_ki": {
+    "kind": "measured",
+    "range": [
+     "number",
+     0.05,
+     100
+    ],
+    "stock": "4.976"
+   },
+   "pid_kp": {
+    "kind": "measured",
+    "range": [
+     "number",
+     1,
+     500
+    ],
+    "stock": "34.838"
+   },
+   "pressure_advance": {
+    "kind": "measured",
+    "range": [
+     "number",
+     0,
+     0.2
+    ],
+    "stock": "0.025"
+   },
+   "pressure_advance_smooth_time": {
+    "kind": "measured",
+    "range": [
+     "number",
+     0.005,
+     0.2
+    ],
+    "stock": "0.035"
+   },
+   "pullup_resistor": {
+    "kind": "hardware",
+    "stock": "11500"
+   },
+   "rotation_distance": {
+    "kind": "measured",
+    "range": [
+     "number",
+     5.5,
+     7.5
+    ],
+    "stock": "6.5"
+   },
+   "sensor_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PA5"
+   },
+   "sensor_type": {
+    "kind": "hardware",
+    "stock": "extruder_thermistor"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PA8"
+   }
+  },
+  "fan_generic fan0": {
+   "max_power": {
+    "kind": "plain",
+    "stock": "1.0"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu: PB0"
+   }
+  },
+  "fan_generic fan1": {
+   "max_power": {
+    "kind": "plain",
+    "stock": "1.0"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu: PA7"
+   }
+  },
+  "fan_generic fan2": {
+   "max_power": {
+    "kind": "plain",
+    "stock": "1.0"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "PB0"
+   }
+  },
+  "fan_generic fan3": {
+   "max_power": {
+    "kind": "plain",
+    "stock": "1.0"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "PE11"
+   }
+  },
+  "gcode_arcs": {
+   "resolution": {
+    "kind": "plain",
+    "stock": "1.0"
+   }
+  },
+  "heater_bed": {
+   "control": {
+    "kind": "measured",
+    "range": [
+     "word",
+     "pid"
+    ],
+    "stock": "pid"
+   },
+   "heater_pin": {
+    "kind": "hardware",
+    "stock": "PD12"
+   },
+   "max_power": {
+    "keep": "any",
+    "kind": "wingman",
+    "stock": "1.0",
+    "strict": "lower",
+    "value": "0.8"
+   },
+   "max_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "110",
+    "strict": "lower"
+   },
+   "min_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "-0",
+    "strict": "higher"
+   },
+   "pid_kd": {
+    "kind": "measured",
+    "range": [
+     "number",
+     1,
+     5000
+    ],
+    "stock": "783.849"
+   },
+   "pid_ki": {
+    "kind": "measured",
+    "range": [
+     "number",
+     0.05,
+     100
+    ],
+    "stock": "1.820"
+   },
+   "pid_kp": {
+    "kind": "measured",
+    "range": [
+     "number",
+     1,
+     500
+    ],
+    "stock": "73.571"
+   },
+   "sensor_pin": {
+    "kind": "hardware",
+    "stock": "PC5"
+   },
+   "sensor_type": {
+    "kind": "hardware",
+    "stock": "bed_thermistor"
+   }
+  },
+  "heater_fan bed_fan": {
+   "heater": {
+    "kind": "hardware",
+    "stock": "heater_bed"
+   },
+   "heater_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "35",
+    "strict": "lower"
+   },
+   "kick_start_time": {
+    "kind": "plain",
+    "stock": "0.5"
+   },
+   "max_power": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "1.0",
+    "strict": "higher"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "PE14"
+   },
+   "tachometer_pin": {
+    "kind": "hardware",
+    "stock": "PB10"
+   },
+   "tachometer_poll_interval": {
+    "kind": "hardware",
+    "stock": "0.001375"
+   },
+   "tachometer_ppr": {
+    "kind": "hardware",
+    "stock": "2"
+   }
+  },
+  "heater_fan hotend_fan": {
+   "heater": {
+    "kind": "hardware",
+    "stock": "extruder"
+   },
+   "heater_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "45",
+    "strict": "lower"
+   },
+   "kick_start_time": {
+    "kind": "plain",
+    "stock": "0.5"
+   },
+   "max_power": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "1.0",
+    "strict": "higher"
+   },
+   "pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu: PA6"
+   },
+   "tachometer_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu: PA1"
+   },
+   "tachometer_poll_interval": {
+    "kind": "hardware",
+    "stock": "0.0013"
+   },
+   "tachometer_ppr": {
+    "kind": "hardware",
+    "stock": "1"
+   }
+  },
+  "homing_override": {
+   "axes": {
+    "kind": "hardware",
+    "stock": "xyz"
+   },
+   "gcode": {
+    "kind": "hardware",
+    "stock": "\n{% if not 'Z' in params and not 'Y' in params and 'X' in params %}\nG90\nG0 Z5 F300\nM9928 X\n{% elif not 'Z' in params and not 'X' in params and 'Y' in params %}\nG90\nG0 Z5 F300\nM9928 Y\n{% elif not 'Z' in params and 'X' in params and 'Y' in params %}\nG90\nG0 Z5 F300\nM9928 X\nM9928 Y\n{% elif 'Z' in params and not 'X' in params and not 'Y' in params %}\nG90\nG0  X271 Y251 F9000\nM9928 Z\nG0  Z10 F600\n{% else %}\nG90\nG0 Z5 F300\nM9928 X\nM9928 Y\nG90\nG0  X271 Y251 F9000\nM9928 Z\nG0  Z10 F600\n{% endif %}"
+   },
+   "set_position_z": {
+    "kind": "hardware",
+    "stock": "0"
+   }
+  },
+  "idle_timeout": {
+   "gcode": {
+    "kind": "plain",
+    "stock": "_IDLE_TIMEOUT"
+   },
+   "timeout": {
+    "kind": "wingman",
+    "stock": "1800",
+    "value": "7200"
+   }
+  },
+  "input_shaper": {
+   "damping_ratio_x": {
+    "kind": "wingman",
+    "stock": "0.001",
+    "value": null
+   },
+   "damping_ratio_y": {
+    "kind": "wingman",
+    "stock": "0.001",
+    "value": null
+   },
+   "shaper_freq_x": {
+    "kind": "measured",
+    "range": [
+     "number",
+     15,
+     150
+    ],
+    "stock": null
+   },
+   "shaper_freq_y": {
+    "kind": "measured",
+    "range": [
+     "number",
+     15,
+     150
+    ],
+    "stock": null
+   },
+   "shaper_type": {
+    "kind": "measured",
+    "range": [
+     "word",
+     "mzv zv ei 2hump_ei 3hump_ei smooth_mzv smooth_zv smooth_ei zvd"
+    ],
+    "stock": null
+   },
+   "shaper_type_x": {
+    "kind": "measured",
+    "range": [
+     "word",
+     "mzv zv ei 2hump_ei 3hump_ei smooth_mzv smooth_zv smooth_ei zvd"
+    ],
+    "stock": null
+   },
+   "shaper_type_y": {
+    "kind": "measured",
+    "range": [
+     "word",
+     "mzv zv ei 2hump_ei 3hump_ei smooth_mzv smooth_zv smooth_ei zvd"
+    ],
+    "stock": null
+   }
+  },
+  "lis2dw": {
+   "axes_map": {
+    "kind": "hardware",
+    "stock": "x,z,y"
+   },
+   "cs_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PB12"
+   },
+   "spi_software_miso_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PB14"
+   },
+   "spi_software_mosi_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PB15"
+   },
+   "spi_software_sclk_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PB13"
+   }
+  },
+  "mcu": {
+   "canbus_uuid": {
+    "kind": "id",
+    "stock": null
+   }
+  },
+  "mcu extra_mcu": {
+   "canbus_uuid": {
+    "kind": "id",
+    "stock": null
+   }
+  },
+  "output_pin main_led": {
+   "pin": {
+    "kind": "hardware",
+    "stock": "PD13"
+   },
+   "value": {
+    "kind": "plain",
+    "stock": "1.0"
+   }
+  },
+  "printer": {
+   "kinematics": {
+    "kind": "hardware",
+    "stock": "corexy"
+   },
+   "max_accel": {
+    "kind": "wingman",
+    "stock": "40000",
+    "value": "3000"
+   },
+   "max_velocity": {
+    "kind": "wingman",
+    "stock": "700",
+    "value": "300"
+   },
+   "max_z_accel": {
+    "kind": "plain",
+    "stock": "500"
+   },
+   "max_z_velocity": {
+    "kind": "wingman",
+    "stock": "10",
+    "value": "15"
+   },
+   "minimum_cruise_ratio": {
+    "kind": "wingman",
+    "stock": "0.25",
+    "value": "0.5"
+   },
+   "square_corner_velocity": {
+    "kind": "plain",
+    "stock": "5.0"
+   }
+  },
+  "probe_eddy_current eddy": {
+   "calibrate": {
+    "kind": "measured",
+    "range": [
+     "table"
+    ],
+    "stock": null
+   },
+   "i2c_bus": {
+    "kind": "hardware",
+    "stock": "i2c2"
+   },
+   "i2c_mcu": {
+    "kind": "hardware",
+    "stock": "extra_mcu"
+   },
+   "reg_drive_current": {
+    "kind": "measured",
+    "range": [
+     "number",
+     8,
+     31
+    ],
+    "stock": null
+   },
+   "sensor_type": {
+    "kind": "hardware",
+    "stock": "ldc1612"
+   },
+   "vir_contact_speed": {
+    "kind": "plain",
+    "stock": "3.0"
+   },
+   "x_offset": {
+    "kind": "hardware",
+    "stock": "-19.8"
+   },
+   "y_offset": {
+    "kind": "hardware",
+    "stock": "-0.75"
+   },
+   "z_offset": {
+    "kind": "measured",
+    "range": [
+     "number",
+     0.5,
+     6
+    ],
+    "stock": "3.50"
+   }
+  },
+  "quad_gantry_level": {
+   "gantry_corners": {
+    "kind": "hardware",
+    "stock": "\n-70,-40\n550,600"
+   },
+   "horizontal_move_z": {
+    "kind": "plain",
+    "stock": "15"
+   },
+   "max_adjust": {
+    "kind": "wingman",
+    "stock": "20",
+    "value": "10"
+   },
+   "points": {
+    "kind": "hardware",
+    "stock": "\n50, 30\n50, 470\n490, 470\n490, 30"
+   },
+   "retries": {
+    "kind": "wingman",
+    "stock": "15",
+    "value": "10"
+   },
+   "retry_tolerance": {
+    "kind": "wingman",
+    "stock": "0.1",
+    "value": "0.0075"
+   },
+   "speed": {
+    "kind": "wingman",
+    "stock": "400",
+    "value": "200"
+   }
+  },
+  "resonance_tester": {
+   "accel_chip": {
+    "kind": "hardware",
+    "stock": "lis2dw"
+   },
+   "accel_per_hz": {
+    "kind": "plain",
+    "stock": "100"
+   },
+   "hz_per_sec": {
+    "kind": "plain",
+    "stock": "1.0"
+   },
+   "max_freq": {
+    "kind": "wingman",
+    "stock": "45",
+    "value": null
+   },
+   "max_smoothing": {
+    "kind": "plain",
+    "stock": "0.25"
+   },
+   "min_freq": {
+    "kind": "wingman",
+    "stock": "35",
+    "value": null
+   },
+   "probe_points": {
+    "kind": "plain",
+    "stock": "\n250, 250, 30"
+   }
+  },
+  "save_variables": {
+   "filename": {
+    "kind": "hardware",
+    "stock": "/home/sovol/printer_data/config/saved_variables.cfg"
+   }
+  },
+  "stepper_x": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "PD7"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PD5"
+   },
+   "endstop_pin": {
+    "kind": "hardware",
+    "stock": "^extra_mcu:PA10"
+   },
+   "full_steps_per_rotation": {
+    "kind": "hardware",
+    "stock": "200"
+   },
+   "homing_retract_dist": {
+    "kind": "plain",
+    "stock": "3"
+   },
+   "homing_retract_speed": {
+    "kind": "plain",
+    "stock": "15.0"
+   },
+   "homing_speed": {
+    "kind": "wingman",
+    "stock": "120",
+    "value": "50"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "position_endstop": {
+    "kind": "hardware",
+    "stock": "-11"
+   },
+   "position_max": {
+    "kind": "hardware",
+    "stock": "502"
+   },
+   "position_min": {
+    "kind": "hardware",
+    "stock": "-11"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PE1"
+   }
+  },
+  "stepper_y": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "PD2"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PD0"
+   },
+   "endstop_pin": {
+    "kind": "hardware",
+    "stock": "^PD1"
+   },
+   "full_steps_per_rotation": {
+    "kind": "hardware",
+    "stock": "200"
+   },
+   "homing_retract_dist": {
+    "kind": "plain",
+    "stock": "3"
+   },
+   "homing_retract_speed": {
+    "kind": "plain",
+    "stock": "15.0"
+   },
+   "homing_speed": {
+    "kind": "wingman",
+    "stock": "120",
+    "value": "50"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "position_endstop": {
+    "kind": "hardware",
+    "stock": "505"
+   },
+   "position_max": {
+    "kind": "hardware",
+    "stock": "505"
+   },
+   "position_min": {
+    "kind": "hardware",
+    "stock": "-1"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PD3"
+   }
+  },
+  "stepper_z": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "PC9"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PA10"
+   },
+   "endstop_pin": {
+    "kind": "hardware",
+    "stock": "probe: z_virtual_endstop"
+   },
+   "gear_ratio": {
+    "kind": "hardware",
+    "stock": "80:12"
+   },
+   "homing_retract_dist": {
+    "kind": "plain",
+    "stock": "5.0"
+   },
+   "homing_retract_speed": {
+    "kind": "plain",
+    "stock": "10.0"
+   },
+   "homing_speed": {
+    "kind": "plain",
+    "stock": "10.0"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "position_max": {
+    "kind": "hardware",
+    "stock": "505"
+   },
+   "position_min": {
+    "kind": "hardware",
+    "stock": "-10"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "second_homing_speed": {
+    "kind": "plain",
+    "stock": "5.0"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PA8"
+   }
+  },
+  "stepper_z1": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "!PD15"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PC8"
+   },
+   "gear_ratio": {
+    "kind": "hardware",
+    "stock": "80:12"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PC6"
+   }
+  },
+  "stepper_z2": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "PA4"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PA7"
+   },
+   "gear_ratio": {
+    "kind": "hardware",
+    "stock": "80:12"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PA5"
+   }
+  },
+  "stepper_z3": {
+   "dir_pin": {
+    "kind": "hardware",
+    "stock": "!PB12"
+   },
+   "enable_pin": {
+    "kind": "hardware",
+    "stock": "!PB15"
+   },
+   "gear_ratio": {
+    "kind": "hardware",
+    "stock": "80:12"
+   },
+   "microsteps": {
+    "kind": "hardware",
+    "stock": "16"
+   },
+   "rotation_distance": {
+    "kind": "hardware",
+    "stock": "40"
+   },
+   "step_pin": {
+    "kind": "hardware",
+    "stock": "PB13"
+   }
+  },
+  "temperature_sensor Host_temp": {
+   "max_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "100",
+    "strict": "lower"
+   },
+   "min_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "0",
+    "strict": "higher"
+   },
+   "sensor_type": {
+    "kind": "hardware",
+    "stock": "temperature_host"
+   }
+  },
+  "temperature_sensor mcu_temp": {
+   "max_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "100",
+    "strict": "lower"
+   },
+   "min_temp": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "0",
+    "strict": "higher"
+   },
+   "sensor_type": {
+    "kind": "hardware",
+    "stock": "temperature_mcu"
+   }
+  },
+  "thermistor bed_thermistor": {
+   "resistance1": {
+    "kind": "hardware",
+    "stock": "100000"
+   },
+   "resistance2": {
+    "kind": "hardware",
+    "stock": "18085.4"
+   },
+   "resistance3": {
+    "kind": "hardware",
+    "stock": "5362.6"
+   },
+   "temperature1": {
+    "kind": "hardware",
+    "stock": "25"
+   },
+   "temperature2": {
+    "kind": "hardware",
+    "stock": "50"
+   },
+   "temperature3": {
+    "kind": "hardware",
+    "stock": "100"
+   }
+  },
+  "tmc2209 extruder": {
+   "hold_current": {
+    "kind": "wingman",
+    "stock": "0.3",
+    "strict": "lower",
+    "value": null
+   },
+   "interpolate": {
+    "kind": "plain",
+    "stock": "True"
+   },
+   "run_current": {
+    "kind": "safety",
+    "stock": "0.8",
+    "strict": "lower"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.150"
+   },
+   "uart_address": {
+    "kind": "hardware",
+    "stock": "3"
+   },
+   "uart_pin": {
+    "kind": "hardware",
+    "stock": "extra_mcu:PA12"
+   }
+  },
+  "tmc2209 stepper_z": {
+   "interpolate": {
+    "kind": "plain",
+    "stock": "true"
+   },
+   "run_current": {
+    "kind": "safety",
+    "stock": "1.2",
+    "strict": "lower"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.150"
+   },
+   "stealthchop_threshold": {
+    "kind": "wingman",
+    "stock": "999999",
+    "value": "0"
+   },
+   "uart_address": {
+    "kind": "hardware",
+    "stock": "3"
+   },
+   "uart_pin": {
+    "kind": "hardware",
+    "stock": "PA9"
+   }
+  },
+  "tmc2209 stepper_z1": {
+   "interpolate": {
+    "kind": "plain",
+    "stock": "true"
+   },
+   "run_current": {
+    "kind": "safety",
+    "stock": "1.2",
+    "strict": "lower"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.150"
+   },
+   "stealthchop_threshold": {
+    "kind": "wingman",
+    "stock": "999999",
+    "value": "0"
+   },
+   "uart_address": {
+    "kind": "hardware",
+    "stock": "3"
+   },
+   "uart_pin": {
+    "kind": "hardware",
+    "stock": "PC7"
+   }
+  },
+  "tmc2209 stepper_z2": {
+   "interpolate": {
+    "kind": "plain",
+    "stock": "true"
+   },
+   "run_current": {
+    "kind": "safety",
+    "stock": "1.2",
+    "strict": "lower"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.150"
+   },
+   "stealthchop_threshold": {
+    "kind": "wingman",
+    "stock": "999999",
+    "value": "0"
+   },
+   "uart_address": {
+    "kind": "hardware",
+    "stock": "3"
+   },
+   "uart_pin": {
+    "kind": "hardware",
+    "stock": "PA6"
+   }
+  },
+  "tmc2209 stepper_z3": {
+   "interpolate": {
+    "kind": "plain",
+    "stock": "true"
+   },
+   "run_current": {
+    "kind": "safety",
+    "stock": "1.2",
+    "strict": "lower"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.150"
+   },
+   "stealthchop_threshold": {
+    "kind": "wingman",
+    "stock": "999999",
+    "value": "0"
+   },
+   "uart_address": {
+    "kind": "hardware",
+    "stock": "3"
+   },
+   "uart_pin": {
+    "kind": "hardware",
+    "stock": "PB14"
+   }
+  },
+  "tmc5160 stepper_x": {
+   "cs_pin": {
+    "kind": "hardware",
+    "stock": "PE0"
+   },
+   "driver_hend": {
+    "kind": "wingman",
+    "stock": "0",
+    "value": null
+   },
+   "driver_hstrt": {
+    "kind": "wingman",
+    "stock": "7",
+    "value": null
+   },
+   "driver_iholddelay": {
+    "kind": "wingman",
+    "stock": "15",
+    "value": null
+   },
+   "driver_multistep_filt": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_autograd": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_autoscale": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_freq": {
+    "kind": "wingman",
+    "stock": "2",
+    "value": null
+   },
+   "driver_pwm_ofs": {
+    "kind": "wingman",
+    "stock": "28",
+    "value": null
+   },
+   "driver_pwm_reg": {
+    "kind": "wingman",
+    "stock": "8",
+    "value": null
+   },
+   "driver_tbl": {
+    "kind": "wingman",
+    "stock": "3",
+    "value": null
+   },
+   "driver_toff": {
+    "kind": "wingman",
+    "stock": "5",
+    "value": null
+   },
+   "driver_tpowerdown": {
+    "kind": "wingman",
+    "stock": "1",
+    "value": null
+   },
+   "driver_vhighchm": {
+    "kind": "wingman",
+    "stock": "1",
+    "value": null
+   },
+   "driver_vhighfs": {
+    "kind": "wingman",
+    "stock": "0",
+    "value": null
+   },
+   "interpolate": {
+    "kind": "wingman",
+    "stock": "false",
+    "value": "true"
+   },
+   "run_current": {
+    "kind": "wingman",
+    "stock": "3.0",
+    "strict": "lower",
+    "value": "1.8"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.05"
+   },
+   "spi_software_miso_pin": {
+    "kind": "hardware",
+    "stock": "PB5"
+   },
+   "spi_software_mosi_pin": {
+    "kind": "hardware",
+    "stock": "PB6"
+   },
+   "spi_software_sclk_pin": {
+    "kind": "hardware",
+    "stock": "PB4"
+   },
+   "stealthchop_threshold": {
+    "kind": "plain",
+    "stock": "0"
+   }
+  },
+  "tmc5160 stepper_y": {
+   "cs_pin": {
+    "kind": "hardware",
+    "stock": "PD4"
+   },
+   "driver_hend": {
+    "kind": "wingman",
+    "stock": "0",
+    "value": null
+   },
+   "driver_hstrt": {
+    "kind": "wingman",
+    "stock": "7",
+    "value": null
+   },
+   "driver_iholddelay": {
+    "kind": "wingman",
+    "stock": "15",
+    "value": null
+   },
+   "driver_multistep_filt": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_autograd": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_autoscale": {
+    "kind": "wingman",
+    "stock": "True",
+    "value": null
+   },
+   "driver_pwm_freq": {
+    "kind": "wingman",
+    "stock": "2",
+    "value": null
+   },
+   "driver_pwm_ofs": {
+    "kind": "wingman",
+    "stock": "28",
+    "value": null
+   },
+   "driver_pwm_reg": {
+    "kind": "wingman",
+    "stock": "8",
+    "value": null
+   },
+   "driver_tbl": {
+    "kind": "wingman",
+    "stock": "3",
+    "value": null
+   },
+   "driver_toff": {
+    "kind": "wingman",
+    "stock": "5",
+    "value": null
+   },
+   "driver_tpowerdown": {
+    "kind": "wingman",
+    "stock": "1",
+    "value": null
+   },
+   "driver_vhighchm": {
+    "kind": "wingman",
+    "stock": "1",
+    "value": null
+   },
+   "driver_vhighfs": {
+    "kind": "wingman",
+    "stock": "0",
+    "value": null
+   },
+   "interpolate": {
+    "kind": "wingman",
+    "stock": "false",
+    "value": "true"
+   },
+   "run_current": {
+    "kind": "wingman",
+    "stock": "3.0",
+    "strict": "lower",
+    "value": "1.8"
+   },
+   "sense_resistor": {
+    "kind": "hardware",
+    "stock": "0.05"
+   },
+   "spi_software_miso_pin": {
+    "kind": "hardware",
+    "stock": "PB5"
+   },
+   "spi_software_mosi_pin": {
+    "kind": "hardware",
+    "stock": "PB6"
+   },
+   "spi_software_sclk_pin": {
+    "kind": "hardware",
+    "stock": "PB4"
+   },
+   "stealthchop_threshold": {
+    "kind": "plain",
+    "stock": "0"
+   }
+  },
+  "verify_heater extruder": {
+   "check_gain_time": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "20",
+    "stock": "30",
+    "strict": "lower"
+   },
+   "heating_gain": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "2",
+    "strict": "higher"
+   },
+   "hysteresis": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "5",
+    "stock": "10",
+    "strict": "lower"
+   },
+   "max_error": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "120",
+    "strict": "lower"
+   }
+  },
+  "verify_heater heater_bed": {
+   "check_gain_time": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "60",
+    "stock": "90",
+    "strict": "lower"
+   },
+   "heating_gain": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "2",
+    "stock": "1",
+    "strict": "higher"
+   },
+   "hysteresis": {
+    "keep": "any",
+    "kind": "safety",
+    "missing": "5",
+    "stock": "10",
+    "strict": "lower"
+   },
+   "max_error": {
+    "keep": "any",
+    "kind": "safety",
+    "stock": "120",
+    "strict": "lower"
+   }
+  },
+  "virtual_sdcard": {
+   "path": {
+    "kind": "hardware",
+    "stock": "/home/sovol/printer_data/gcodes/"
+   }
+  },
+  "z_offset_calibration": {
+   "center_xy_position": {
+    "kind": "hardware",
+    "stock": "-10,10"
+   },
+   "contact_probe": {
+    "kind": "hardware",
+    "stock": "probe_eddy_current eddy"
+   },
+   "endstop_xy_position": {
+    "kind": "hardware",
+    "stock": "250,251"
+   },
+   "internal_endstop_offset": {
+    "kind": "hardware",
+    "stock": "-0.2"
+   },
+   "non_contact_probe": {
+    "kind": "hardware",
+    "stock": "probe_eddy_current eddy"
+   },
+   "z_hop": {
+    "kind": "plain",
+    "stock": "5"
+   },
+   "z_hop_speed": {
+    "kind": "plain",
+    "stock": "10"
+   }
+  }
+ },
+ "toolhead_sensor": {
+  "lowest_max_temp": 70,
+  "options": {
+   "max_temp": "100",
+   "min_temp": "0",
+   "sensor_mcu": "extra_mcu",
+   "sensor_type": "temperature_mcu"
+  },
+  "section": "temperature_sensor Toolhead_Temp"
+ }
+}
