@@ -196,6 +196,17 @@ Want to know how it all works, with the measurements behind it? It's all in the 
 > [!WARNING]
 > Stay near the printer while it heats and prints. Nothing here is certified, and you are responsible for your printer.
 
+## What's next
+
+- **A small fan for the toolhead,** for long ASA prints
+- **Support for Sovol software 2.2.0**
+- **A tested OrcaSlicer profile**
+- **A shorter heat soak for small parts:** they need less stillness than a full bed
+- **Updating Wingman with Ground Crew,** from one version to the next
+- **Testing with the filament buffer.** Do you still use yours? We'd love your help.
+
+No dates, no promises. Something missing? Open an [issue](https://github.com/brianadreger/Wingman-SV08-Max/issues).
+
 ## Questions and problems
 
 Open an [issue](https://github.com/brianadreger/Wingman-SV08-Max/issues) with what you were printing, what `SVMAX_SETTINGS` prints in the console, and a photo if it is about the first layer. Please don't post your whole `klippy.log`: it contains your printer's configuration and board IDs.
