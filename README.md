@@ -12,13 +12,14 @@
 
 Wingman is a free add-on for the Klipper software your SV08 Max already runs. It takes over everything between "print" and the first line: it warms up, waits until the printer holds still, sets the first-layer height itself, and prints.
 
-Same printer. Same Mainsail screen. Nothing gets flashed, and one command takes it all out again.
+**Only Sovol hardware needed.** Same printer, same Mainsail screen, and nothing gets flashed. (For Sovol's chamber heater, add one small thermistor and a printed pipe.)
 
 - **Autopilot (almost):** press print, and it does everything up to the first line. Almost, because a good pilot stays in the seat.
-- **Touch and Go:** the nozzle touches the bed 11 times and sets the first-layer height for this print.
-- **Cabin Heat:** warms the chamber and holds it steady, with Sovol's chamber heater.
+- **Touch and Go:** nails the first-layer height, with a whole process behind it. The printer settles, the nozzle checks that it really holds still, the bed is leveled and mapped hot, and then 11 touches find where the nozzle meets the sheet. It even allows for the nozzle getting longer as it heats up. On every print.
+- **Cabin Heat:** manages the chamber heat intelligently from start to finish, with Sovol's own heater. It warms up fast, holds steady, and eases off when the toolhead board gets too hot.
 - **Descent:** after a hot print, bed and chamber come down slowly, in steps, so a big part doesn't cool too fast.
-- **Ground Crew:** installs Wingman and shows you every change first. **Return to Base** takes it out again.
+- **Ground Crew:** installs it all from a page in your browser, and shows you every change first.
+- **Return to Base:** if you two don't get along, one command puts your old settings back. No hard feelings.
 
 <p align="center">
   <img src="images/sequence.webp" alt="The start of every print: pre-flight checks, warm up, hold until it settles, double-check with the nozzle, level and map the bed, set the height with 11 touches, print." width="100%">
@@ -54,14 +55,14 @@ While it warms up, the gap between nozzle and bed moves by more than half a mill
 </td>
 <td width="50%" valign="top">
 <img src="images/card_height.webp" alt="Console: 11 touches found the print's zero 0.032 mm too high and corrected it." width="100%">
-<h3>Touch and Go: it sets its own height on every print</h3>
-After leveling, the nozzle taps the bed 11 times and takes out the error it finds. A hotter nozzle is longer, so PLA and ASA each get their own height.
+<h3>Touch and Go: a whole process for one height</h3>
+Settle, check with the nozzle, level, map the bed hot. Only then the nozzle taps the bed 11 times and takes out the error it finds. A hotter nozzle is longer, so PLA and ASA each get their own height. On every print.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/card_chamber.webp" alt="Chart of one ASA run: the chamber reaches 59 degrees in about 15 minutes and reads 60.1 to 60.2 while printing." width="100%">
-<h3>Cabin Heat and Descent: a steady chamber, then a slow cool-down</h3>
+<h3>Cabin Heat and Descent: the chamber, managed from start to finish</h3>
 On December 20: within a degree of 60 °C after about 15 minutes, then 59.8 to 60.2 °C over 1.9 hours of recorded ASA printing. When the print is done, bed and chamber come down in steps. If the toolhead board gets too hot, Wingman lowers the chamber to protect it ([guide](docs/Wingman_SV08_Max_Guide.pdf), 3.6).
 </td>
 <td width="50%" valign="top">
@@ -166,7 +167,7 @@ No chamber heater? Then there is nothing to buy.
    <img src="images/badge.webp" alt="The top of Mainsail: the printer's name, and next to it a badge with Wingman's logo and version." width="550">
 4. **Work through your checklist.** It leads you step by step, with a copy button on every command. Then print something small in PLA and enjoy the view.
 
-**Changed your mind?** Type this, and your old `printer.cfg` comes back exactly as it was. What you calibrated since then is kept as a copy.
+**Changed your mind? Return to Base.** Type this, and your old `printer.cfg` comes back exactly as it was. What you calibrated since then is kept as a copy.
 
 ```
 RETURN_TO_BASE
